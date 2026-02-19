@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .menu{
+            height: 70px;
+            width: 100%;
+            background-color: black;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            font-size: 30px;
+            list-style: none;
+            cursor: pointer;
+        }
+        .menu li{
+            position: relative;
+            padding: 15px;
+
+        }
+        .submenu{
+            background-color:red;
+            height: 200px;
+            width: 300px;
+            position: absolute;
+            top: 100%;
+            list-style: none;
+            display: none;
+        }
+        .menu>li:hover .submenu {
+            display: block;
+        }
+        .DM{
+            background-color:blue;
+            height: 200px;
+            width: 250px;
+            position: absolute;
+            top: 100%;
+            list-style: none;
+            display: none;
+            top: 0.5em;;
+            left: 100%;
+        }
+         .submenu>li:hover .DM{
+            display: block;
+         }
+         .AD{
+            background-color:blue;
+            height: 200px;
+            width: 250px;
+            position: absolute;
+            top: 100%;
+            list-style: none;
+            display:none;
+            top: 0.5em;;
+            left: 100%;
+         }
+         .submenu>li:hover .AD{
+            display: block;
+         }
+          .WD{
+            background-color:green;
+            height: 200px;
+            width: 250px;
+            position: absolute;
+            top: 100%;
+            list-style: none;
+            display:none;
+            top: 0;
+            right: 100%;
+         }
+         .submenu>li:hover .WD{
+            display: block;
+         }
+         .a{
+            background-color:crimson;
+            height: 200px;
+            width: 250px;
+            position: absolute;
+            top: 100%;
+            list-style: none;
+            display:none;
+            top: 0.5em;
+            left: 100%;
+         }
+         .AD>li:hover .a{
+            display: block;
+         }
+    </style>
+</head>
+<body>
+    <ul class="menu">
+         <li>Home</li>
+         <li>Service
+            <ul class="submenu">
+                <li>app development
+                    <ul class="AD">
+                        <li>android
+                            <ul class="a">
+                                <li>samsung</li>
+                                <li>realme</li>
+                            </ul>
+                        </li>
+                        <li>ios</li>
+                    </ul>
+                </li>
+                <li>web development
+                    <ul class="WD">
+                        <li>frontend</li>
+                        <li>backend</li>
+                        <li>full stack</li>
+                    </ul>
+                </li>
+                <li>digital marketing
+                    <ul class="DM">
+                        <li>seo</li>
+                        <li>smo</li>
+                    </ul>
+                </li>
+            </ul>
+         </li>
+         <li>About</li>
+         <li>contact</li>
+    </ul>
+</body>
+</html>

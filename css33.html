@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a{
+             height:  100px;
+             width: 100%;
+              background-color: red;
+               display:  none ;
+        }
+        .b{ 
+             height:  100px;
+             background-color: aqua;
+             width: 100%;
+             margin-top: 10px;
+             display: none;
+        }
+        .c{
+            height: 10xp;
+            width: 100%;
+            margin-top: 10px;
+            background-color: yellow;
+        }
+        @media(max-width:768px){
+            .a{
+                display: none;
+            }
+            .c{
+                display: none;
+            }
+            .b{
+                display: block;
+            }
+        }
+        @media(max-width:480px){
+            .c{
+                display: none;
+
+            }
+            .b{
+                display: none;
+            }
+            .a{
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="a"></div>
+    <div class="b"></div>
+    <div class="c"></div>
+</body>
+</html>

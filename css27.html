@@ -1,0 +1,57 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .menu{
+            height: 70px;
+            width: 100%;
+            background-color: black;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            font-size: 30px;
+            list-style: none;
+            cursor: pointer;
+        }
+        .menu li{
+            position: relative;
+            padding: 15px;}
+        .submenu{
+            background-color:red;
+            height: 200px;
+            width: 300px;
+            position: absolute;
+            top: 100%;
+            list-style: none;
+            display: none;
+        }
+        .menu>li:hover .submenu {
+            display: block;
+        }
+     </style>
+ </head>
+ <body>
+    <nav></nav>
+    <ul class="menu">
+        <li>Home
+            <ul class="submenu">
+                <li>You</li>
+                <li>And</li>
+                <li>I</li>
+            </ul>
+        </li>
+        <li>Contact</li>
+        <li>Service</li>
+        <li>About</li>
+    </ul>
+ </body>
+ </html>

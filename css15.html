@@ -1,0 +1,127 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Layout Task</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    border: 2px solid black;
+    padding: 10px;
+    gap: 10px;
+}
+
+.box {
+    border: 2px solid black;
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.inner {
+    border: 2px solid black;
+}
+
+.large {
+    height: 120px;
+}
+
+.small-row {
+    display: flex;
+    gap: 10px;
+}
+
+.vbox {
+    border: 2px solid black;
+    flex: 1;
+    height: 150px;
+}
+
+.hbox {
+    border: 2px solid black;
+    height: 40px;
+}
+
+.box3, .box4 {
+    min-height: 300px;
+}
+
+.top {
+    display: flex;
+    gap: 10px;
+}
+
+.middle {
+    border: 2px solid black;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.long {
+    border: 2px solid black;
+    width: 80%;
+    height: 30px;
+}
+
+.bottom {
+    border: 2px solid black;
+    height: 100px;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="box box1">
+        <div class="inner large"></div>
+        <div class="inner small-row">
+            <div class="vbox"></div>
+            <div class="vbox"></div>
+            <div class="vbox"></div>
+        </div>
+    </div>
+
+    <div class="box box2">
+        <div class="hbox"></div>
+        <div class="hbox"></div>
+        <div class="hbox"></div>
+
+        <div class="inner small-row">
+            <div class="vbox"></div>
+            <div class="vbox"></div>
+        </div>
+    </div>
+
+    <div class="box box3"></div>
+
+    <div class="box box4"></div>
+
+    <div class="box box5">
+        <div class="top">
+            <div class="vbox"></div>
+            <div class="vbox"></div>
+            <div class="vbox"></div>
+        </div>
+
+        <div class="middle">
+            <div class="long"></div>
+        </div>
+
+        <div class="bottom"></div>
+    </div>
+
+</div>
+
+</body>
+</html>

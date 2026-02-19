@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        *{
+            margin: 0;
+            padding: 0;box-sizing: border-box;
+        }
+
+        body{
+            margin-left: 10px;
+        }
+        .outer{
+            height: 96vh;
+            width: 98%;
+            border: 1px solid;
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            justify-content: center;
+        }
+
+        .left, .middle{
+            width: 20%;
+            height: 99%;
+            border: 1px solid;
+        }
+
+        .right{
+           width: 58%;
+            height: 99%;
+            border: 1px solid;
+        }
+
+        .left{
+         display: flex;
+         flex-direction: column;   
+         justify-content: center;
+         align-items: center;
+         gap: 4px;
+        }
+         .upper{
+            width: 85%;
+            height: 35%;
+            border: 1px solid;
+         }
+         .lower{
+            width: 90%;
+            height: 58%;
+            /* border: 1px solid; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+         }
+         .lower div{
+            height: 97%;
+            width: 35%;
+            border: 1px solid;
+         }
+         .middle-first,.middle-second,.middle-third{
+            height: 10%;
+            width: 90%;
+            border: 1px solid;
+            margin: auto;
+            margin-top: 5px;
+         }
+         .middle-third{
+            margin-bottom: 5px;
+         }
+         .middle-fourth{
+            height: 62%;
+            width: 92%;
+            /* border: 1px solid; */
+            margin-top: 15px;
+            margin: auto;
+            display: flex;
+            gap: 2%;
+         } 
+         .middle-fourth-left{
+           height: 100%;
+           width: 15%;
+           border: 1px solid;
+         }
+         .middle-fourth-right{
+            height: 100%;
+           width: 84%;
+           border: 1px solid;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           gap: 2%; 
+         }
+         .middle-fourth-right div{
+            height: 96%;
+            width: 45%;
+            border: 1px solid;
+        
+         }
+         .right{
+            display: flex;
+            align-items: center;
+            gap: 2px;
+         }
+         .right-left1, .right-left2{
+            height: 98%;
+            width: 25%;
+            border: 1px solid;
+            margin-left: 2px;
+          }
+          .right-left3{
+            height: 98%;
+            width: 48%;
+            border: 1px solid;
+            
+          }
+         .right-left3-left1{
+            height: 32%;
+            width: 95%;
+            border: 1px solid;
+            margin: 2px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+         }
+          .right-left3-left1-a,.right-left3-left1-b,.right-left3-left1-c{
+            height: 90%;
+            width: 15%;
+            border: 1px solid;
+          }
+         .right-left3-left2{
+            height: 32%;
+            width: 95%;
+            border: 1px solid;
+            margin: 5px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+         }
+         .right-left3-left1-d{
+            height: 80%;
+            width: 90%;
+            border: 1px solid;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+         }
+         .right-left3-left1-e{
+            height: 80%;
+            width: 90%;
+            border: 1px solid;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+         }
+         .right-left3-left1-f{
+            height: 80%;
+            width: 90%;
+            border: 1px solid;
+         }
+
+         .right-left3-left3{
+            height: 32%;
+            width: 95%;
+            border: 1px solid;
+            margin: auto;
+         }
+     </style>
+</head>
+<body>
+    <div class="outer">
+       <div class="left">
+        <div class="upper"></div>
+        <div class="lower">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+       </div>
+       <div class="middle">
+        <div class="middle-first"></div>
+        <div class="middle-second"></div>
+        <div class="middle-third"></div>
+        <div class="middle-fourth">
+            <div class="middle-fourth-left"></div>
+            <div class="middle-fourth-right">
+                <div></div>
+                <div></div>
+            </div>
+        </div>
+       </div>
+       <div class="right">
+        <div class="right-left1"></div>
+        <div class="right-left2"></div>
+        <div class="right-left3">
+            <div class="right-left3-left1">
+                <div class="right-left3-left1-a"></div>
+                <div class="right-left3-left1-b"></div>
+                <div class="right-left3-left1-c"></div>
+            </div>
+            <div class="right-left3-left2">
+                <div class="right-left3-left1-d">
+                    <div class="right-left3-left1-e">
+                        <div class="right-left3-left1-f"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="right-left3-left3"></div>
+        </div>
+       </div>
+    </div>
+</body>
+</html>
